@@ -1,0 +1,57 @@
+
+#header {
+    width: 100%;
+    height: 100px;
+    background: #34705e;
+    color: #99c2b3;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#menu {
+    width: 200px;
+    height: 500px;
+    background: #274038;
+    position: absolute;
+    top: 100px;
+    left: 0;
+}
+
+#menu a {
+    display: block;
+    color: #99c2b3;
+}
+
+#content {
+    width: 600px;
+    height: 500px;
+    background: #3edec3;
+    position: absolute;
+    top: 100px;
+    left: 200px;
+}
+
+#footer {
+    width: 100%;
+    height: 100px;
+    background: #274038;
+    color: #99c2b3;
+    position: absolute;
+    top: 600px;
+    left: 0;
+}
+
+#books, #movies, #musiks, #games {
+    position: absolute;
+    left: 200px;
+    top: 0;
+    background: #6be3d1;
+    border: 1px #86918f;
+    visibility: hidden;
+    z-index: 1;
+}
+
+#books a, #movies a, #musiks a, #games a {
+    display: block;
+}
