@@ -1,34 +1,24 @@
-
-function hideAll() {
-    document.getElementById("books").style.visibility = "hidden";
-    document.getElementById("movies").style.visibility = "hidden";
-    document.getElementById("musiks").style.visibility = "hidden";
-    document.getElementById("games").style.visibility = "hidden";
+function books(){
+  document.getElementById("book").style.visibility='visible';
+  document.getElementById("movie").style.visibility='hidden';
+  document.getElementById("music").style.visibility='hidden';
+  document.getElementById("game").style.visibility='hidden';
 }
-
-function books() {
-    hideAll();
-    document.getElementById("books").style.visibility = "visible";
+function movies(){
+  document.getElementById("book").style.visibility='hidden';
+  document.getElementById("movie").style.visibility='visible';
+  document.getElementById("music").style.visibility='hidden';
+  document.getElementById("game").style.visibility='hidden';
 }
-
-function movies() {
-    hideAll();
-    document.getElementById("movies").style.visibility = "visible";
+function musiks(){
+  document.getElementById("book").style.visibility='hidden';
+  document.getElementById("movie").style.visibility='hidden';
+  document.getElementById("music").style.visibility='visible';
+  document.getElementById("game").style.visibility='hidden';
 }
-
-function musiks() {
-    hideAll();
-    document.getElementById("musiks").style.visibility = "visible";
-}
-
-function games() {
-    hideAll();
-    document.getElementById("games").style.visibility = "visible";
-}
-
-function message() {
-    var m = "Фамилия: " + document.forma1.surname.value +
-            "\nИмя: " + document.forma1.name.value +
-            "\nНомер группы: " + document.forma1.group.value;
-    alert(m);
+function games(){
+  document.getElementById("book").style.visibility='hidden';
+  document.getElementById("movie").style.visibility='hidden';
+  document.getElementById("music").style.visibility='hidden';
+  document.getElementById("game").style.visibility='visible';
 }
